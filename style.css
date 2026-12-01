@@ -1,0 +1,110 @@
+:root {
+  --bg: #fbf7ef;
+  --ink: #33251a;
+  --muted: #6b5133;
+  --accent: #b05b2a;
+  --card: #fffdf8;
+  --line: #e8ddc9;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  line-height: 1.8;
+}
+
+header.site {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 56px 24px 8px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.mark {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  background: linear-gradient(145deg, #d9b277, #8a5a2b);
+  position: relative;
+  flex: none;
+}
+
+.stone {
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  top: 17px;
+}
+
+.stone.black {
+  left: 11px;
+  background: radial-gradient(circle at 35% 30%, #5a5a5a, #111);
+}
+
+.stone.white {
+  right: 11px;
+  background: radial-gradient(circle at 35% 30%, #fff, #d9d2c3);
+}
+
+h1 { font-size: 28px; margin: 0; letter-spacing: 0.02em; }
+.tagline { margin: 4px 0 0; color: var(--muted); font-size: 15px; }
+
+nav {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 8px 24px 0;
+  font-size: 15px;
+}
+
+nav a { margin-right: 18px; color: var(--muted); }
+
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 24px 24px 64px;
+}
+
+h2 {
+  font-size: 20px;
+  margin: 32px 0 8px;
+  color: var(--accent);
+}
+
+p { margin: 8px 0; }
+ul { margin: 8px 0; padding-left: 22px; }
+li { margin: 4px 0; }
+
+a { color: var(--accent); }
+
+.card {
+  display: block;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 20px 24px;
+  margin: 14px 0;
+  text-decoration: none;
+  color: inherit;
+}
+
+.card h2 { margin: 0 0 4px; }
+.card p { margin: 0; color: var(--muted); }
+
+.meta { color: var(--muted); font-size: 14px; }
+
+footer {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 24px 56px;
+  color: var(--muted);
+  font-size: 14px;
+  border-top: 1px solid var(--line);
+  padding-top: 20px;
+}
